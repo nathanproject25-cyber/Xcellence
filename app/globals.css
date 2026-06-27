@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; }
+body { margin: 0; background: #070816; color: #f8fafc; font-family: Arial, Helvetica, sans-serif; }
+.glass { background: linear-gradient(135deg, rgba(255,255,255,.14), rgba(255,255,255,.06)); border: 1px solid rgba(255,255,255,.16); box-shadow: 0 24px 80px rgba(0,0,0,.35); backdrop-filter: blur(20px); }
+.input { width: 100%; border-radius: 1rem; border: 1px solid rgba(255,255,255,.14); background: rgba(15,23,42,.75); padding: .9rem 1rem; color: white; outline: none; }
+.input:focus { border-color: #a78bfa; box-shadow: 0 0 0 4px rgba(167,139,250,.15); }
+
+@media print {
+  nav, form, button, a { display: none !important; }
+  body { background: white; color: #111827; }
+  main { background: white !important; padding: 0 !important; }
+  .glass { background: white; color: #111827; border: 1px solid #d1d5db; box-shadow: none; break-inside: avoid; }
+}
